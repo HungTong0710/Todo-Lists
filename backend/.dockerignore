@@ -1,0 +1,6 @@
+# Các thư mục không cần thiết
+__pycache__
+.idea
+.pytest_cache
+fastapienv/  # Bỏ qua thư mục môi trường ảo
+*.pyc

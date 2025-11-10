@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9e6b5da3-97f7-4390-b508-24725b5ff291" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2v4DrjzwfkMY7fvMy4jtfGyLq2x" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/ADMIN/Downloads/Workspace/Fast_API&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ADMIN\Documents\fastapi\TodoApp\routers" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-PY-243.22562.220" />
+        <option value="bundled-python-sdk-0fc6c617c4bd-9a18a617cbe4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.22562.220" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9e6b5da3-97f7-4390-b508-24725b5ff291" name="Changes" comment="" />
+      <created>1740720931705</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1740720931705</updated>
+      <workItem from="1740720932857" duration="427000" />
+      <workItem from="1743395655177" duration="11053000" />
+      <workItem from="1743406872220" duration="755000" />
+      <workItem from="1743407935142" duration="1059000" />
+      <workItem from="1743409022610" duration="524000" />
+      <workItem from="1743409749115" duration="7360000" />
+      <workItem from="1743497743342" duration="979000" />
+      <workItem from="1743500975370" duration="433000" />
+      <workItem from="1743513685289" duration="20000" />
+      <workItem from="1743551090876" duration="476000" />
+      <workItem from="1743552491134" duration="87000" />
+      <workItem from="1743554355140" duration="287000" />
+      <workItem from="1743554758552" duration="160000" />
+      <workItem from="1743554941096" duration="653000" />
+      <workItem from="1743590466635" duration="844000" />
+      <workItem from="1743605702700" duration="10000" />
+      <workItem from="1743609729309" duration="8230000" />
+      <workItem from="1743646426336" duration="5051000" />
+      <workItem from="1743651629173" duration="4675000" />
+      <workItem from="1743674312527" duration="194000" />
+      <workItem from="1743676182925" duration="3794000" />
+      <workItem from="1743687634750" duration="10191000" />
+      <workItem from="1743728490617" duration="1876000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
